@@ -139,7 +139,7 @@ oplossing:
 
 <img width="118" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/645da7e8-2ded-4d45-b0df-87ac3990e975">
 
-**"List items <li> are not contained with <ul>, <ol> or <menu> parent elements"**
+**"List items 'li' are not contained with 'ul', 'ol' or 'menu' parent elements"**
 
 dit houdt in:
 * Om voor schermlezer elementen uit een lijst op goede volgorde te volgen, moeten list items ook in de parent elementen staan. Anders weet de screenreader niet om hoeveel items het gaat.
@@ -173,7 +173,7 @@ Ik heb de keyboard test gedaan door met de tab toets door de website heen te tab
 <img width="147" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/25140fec-6f83-4631-b4e1-0ce5e246b425">
 <img width="124" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/3dc32fdd-f330-4224-b7fb-5d52c2376c39">
 <img width="125" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/366d32e1-8b03-42f3-ba97-4fde3af37e65">
-<img width="120" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/b231eb03-8e68-477c-854c-8d229a97fcd3">
+<img width="119" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/b231eb03-8e68-477c-854c-8d229a97fcd3">
 
 
 ### screenreader
@@ -187,13 +187,13 @@ Dit zijn mijn bevindingen van de screenreader test:
 * De account button wordt aangegeven als user.png en ongezadelde afbeelding.
 * Buttons worden aangegeven met knop, aangezien er nog geen url bestaat voor de buttons.
 
-### interactieve elementen
+### interactive elements test
 
 * De 'verlengen' buttons zijn te onderscheiden met de omringende tekst, ze hebben namelijk een andere styling en springen er uit vanwege de rode kleur.
 * Bij het hoveren over de elementen veranderen ze van kleur, misschien niet heel toegankelijk voor iemand met een visuele beperking?
 
 
-### heading & landmarks
+### heading & landmarks test
 
 * De heading hierarchy gaat niet op juiste volgorde.
 * Er is een duidelijke lijn tussen de menu bar en de rest van de pagina.
