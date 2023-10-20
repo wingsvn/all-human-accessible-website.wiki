@@ -96,3 +96,114 @@ Hieronder mijn resultaten uit de test:
 
 De resultaten van deze toegankelijkheidstesten neem ik samen met de overige feedback mee in het ontwerp- en bouwproces.
 
+
+## lighthouse audit
+Ook heb ik een lighthouse test gerund op mijn OBA website.
+Hier uit kwam de score 63.
+
+<img width="454" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/57defd36-c77d-4fdf-821b-81a920e4cbf4">
+
+***
+
+_**names & labels**_
+
+**"buttons do not have an accessible name"**
+
+dit houdt in:
+* De button heeft geen naam, iemand die gebruikt maakt van een screenreader, krijgt alleen "button" te horen, maar krijgt geen informatie over waar de button voor dient.
+
+oplossing:
+* de button een naam geven of de button verwijderen
+
+<img width="189" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/941a13b6-e06f-470b-a0bf-bc4bcfcd87df">
+<img width="245" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/781bee48-2a0b-494f-ab73-7bc607f3dec8">
+
+**"Image elements do not have an [alt] attribute"**
+
+dit houdt in:
+* Er staat geen alternatieve beschrijving bij de afbeelding.
+* visueel beperkten kunnen niet zien om wat voor een afbeelding het gaat en missen eventueel informatie.
+
+oplossing:
+* Een [alt] attribute toevoegen of [alt] leeg laten indien het om een decoratieve element gaat.
+
+_**contrast**_
+
+"background and foreground do not have a sufficient contrast ratio."
+
+dit houdt in:
+* Het contrast tussen kleuren op de pagina voldoen niet aan de WCAG richtlijnen.
+
+oplossing:
+* met behulp van de color contrast analyzer een beter kleurencontrast tussen elementen uitzoeken.
+
+<img width="118" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/645da7e8-2ded-4d45-b0df-87ac3990e975">
+
+**"List items <li> are not contained with <ul>, <ol> or <menu> parent elements"**
+
+dit houdt in:
+* Om voor schermlezer elementen uit een lijst op goede volgorde te volgen, moeten list items ook in de parent elementen staan. Anders weet de screenreader niet om hoeveel items het gaat.
+
+<img width="182" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/5dc0ddc9-ad04-483e-9bd4-27efd92e59e6">
+
+
+**"Heading elements  are not in a sequentially-descending order"**
+
+dit houdt in:
+* heading elementen staan niet op juiste volgorde. h6 staat namelijk na h1.
+
+oplossing:
+* h6 veranderen in h2
+
+
+## handmatige toegankelijkheidstest
+
+### keyboard test
+
+Ik heb de keyboard test gedaan door met de tab toets door de website heen te tabben.
+
+* Hij gaat volgens DOM order.
+* De toggle voor het uitklappen van de navigatiebar werkt niet.
+* De search bar heeft geen focus ring.
+* Interactieve elementen in de navigatiebar hebben een duidelijke focus ring of outline.
+* De darkmode switch wordt overgeslagen.
+* Interactieve elementen op de hoofdpagina, zoals de verlengen button heeft ook een outline, maar deze is niet heel goed zichtbaar.
+
+<img width="148" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/678eed79-b6d6-4c4e-b55f-ee0bc9e7e125">
+<img width="147" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/25140fec-6f83-4631-b4e1-0ce5e246b425">
+<img width="124" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/3dc32fdd-f330-4224-b7fb-5d52c2376c39">
+<img width="125" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/366d32e1-8b03-42f3-ba97-4fde3af37e65">
+<img width="120" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/b231eb03-8e68-477c-854c-8d229a97fcd3">
+
+
+### screenreader
+
+Dit zijn mijn bevindingen van de screenreader test:
+
+* De website gaat volgens DOM order
+* De search bar werkt wanneer de navigatiebar is uitgeklapt, maar wordt overgeslagen wanneer deze is ingeklapt.
+* Er wordt aangegeven dat er 8 items zijn in de lijst, maar het zijn er 9.
+* Alle interactieve- en non-interactieve elementen hebben een focus ring/outline.
+* De account button wordt aangegeven als user.png en ongezadelde afbeelding.
+* Buttons worden aangegeven met knop, aangezien er nog geen url bestaat voor de buttons.
+
+### interactieve elementen
+
+* De 'verlengen' buttons zijn te onderscheiden met de omringende tekst, ze hebben namelijk een andere styling en springen er uit vanwege de rode kleur.
+* Bij het hoveren over de elementen veranderen ze van kleur, misschien niet heel toegankelijk voor iemand met een visuele beperking?
+
+
+### heading & landmarks
+
+* De heading hierarchy gaat niet op juiste volgorde.
+* Er is een duidelijke lijn tussen de menu bar en de rest van de pagina.
+
+
+
+
+
+
+
+
+
+
