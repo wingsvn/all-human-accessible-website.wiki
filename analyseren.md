@@ -169,11 +169,11 @@ Ik heb de keyboard test gedaan door met de tab toets door de website heen te tab
 * De darkmode switch wordt overgeslagen.
 * Interactieve elementen op de hoofdpagina, zoals de verlengen button heeft ook een outline, maar deze is niet heel goed zichtbaar.
 
-<img width="148" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/678eed79-b6d6-4c4e-b55f-ee0bc9e7e125">
-<img width="147" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/25140fec-6f83-4631-b4e1-0ce5e246b425">
-<img width="124" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/3dc32fdd-f330-4224-b7fb-5d52c2376c39">
-<img width="125" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/366d32e1-8b03-42f3-ba97-4fde3af37e65">
-<img width="119" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/b231eb03-8e68-477c-854c-8d229a97fcd3">
+<img width="138" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/678eed79-b6d6-4c4e-b55f-ee0bc9e7e125">
+<img width="137" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/25140fec-6f83-4631-b4e1-0ce5e246b425">
+<img width="114" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/3dc32fdd-f330-4224-b7fb-5d52c2376c39">
+<img width="115" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/366d32e1-8b03-42f3-ba97-4fde3af37e65">
+<img width="110" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/b231eb03-8e68-477c-854c-8d229a97fcd3">
 
 
 ### screenreader
