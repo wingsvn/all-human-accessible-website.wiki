@@ -184,7 +184,7 @@ Dit zijn mijn bevindingen van de screenreader test:
 * De search bar werkt wanneer de navigatiebar is uitgeklapt, maar wordt overgeslagen wanneer deze is ingeklapt.
 * Er wordt aangegeven dat er 8 items zijn in de lijst, maar het zijn er 9.
 * Alle interactieve- en non-interactieve elementen hebben een focus ring/outline.
-* De account button wordt aangegeven als user.png en ongezadelde afbeelding.
+* De account button wordt aangegeven als user.png en ongelabelde afbeelding.
 * Buttons worden aangegeven met knop, aangezien er nog geen url bestaat voor de buttons.
 
 ### interactive elements test
