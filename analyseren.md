@@ -36,7 +36,7 @@ Hieronder mijn resultaten uit de test:
   * Dit is voor zowel voor minimum AA niveau als voor AAA niveau onvoldoende.
 * De rode tekst op de main pagina - 3.3:1
   * Dit is voor zowel voor minimum AA niveau als voor AAA niveau onvoldoende.
-* De rode buttons met zwarte tekst - 4:1
+* De rode buttons met witte tekst - 4:1
   * Dit is voor zowel voor minimum AA niveau als voor AAA niveau onvoldoende.
 * de zwarte button met witte tekst - 21:1
   * Het hoogst haalbare contrast en dus voldoende voor AA en AAA niveau.
