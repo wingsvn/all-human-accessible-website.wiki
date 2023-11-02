@@ -1,4 +1,4 @@
-# issues aanmaken
+# issues
 
 Allereerst heb ik issues aangemaakt op mijn repository vanuit de feedback van de opdrachtgever en vanuit de resultaten die uit de toegankelijkheid test kwamen.
 
