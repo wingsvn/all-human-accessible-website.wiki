@@ -16,3 +16,4 @@ Na het presenteren van mijn website heb ik feedback ontvangen, namelijk het volg
 * Verder goed consistent en duidelijk.
 
 Dit neem ik mee naar de volgende sprint door er issues van aan te maken.
+<img width="800" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/15e55e77-8d35-4312-9b8d-561f22bbdc89">
