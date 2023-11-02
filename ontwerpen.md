@@ -1,7 +1,3 @@
-# issues aanmaken
-
-Allereerst heb ik issues aangemaakt vanuit de feedback van de opdrachtgever en vanuit de resultaten die uit de toegankelijkheidstest kwamen.
-
 # nieuw design
 
 De feedback dat heb ik heb verwerkt in mijn design zijn: de beschrijving verwijderen, DVD's en CD's toevoegen en een 
