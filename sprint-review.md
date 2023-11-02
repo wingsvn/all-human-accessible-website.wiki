@@ -1,5 +1,10 @@
 Ik heb met de opdrachtgever van OBA, Mark Vos, en andere studenten een sprint review gedaan via Teams. Ik heb mijn website gepresenteerd aan Mark en verteld dat ik me heb bezig. gehouden met dezelfde userstory, maar dat ik feedback uit de vorige sprint en toegankelijkheid erin heb verwerkt. 
 
+<img width="800" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/e4e99c90-07ae-4437-8b29-2a6eb1193506">
+
+<img width="800" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/fc351e5c-6c01-47b9-b5e0-0ea6ff43878f">
+
+
 Na het presenteren van mijn website heb ik feedback ontvangen, namelijk het volgende:
 * Een button toevoegen i.p.v. de scroll-bar.
 * Specifieke afbeeldingen voor de DVD's en CD's toevoegen, zoals ik dat voor de boeken heb gedaan.
