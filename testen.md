@@ -1,4 +1,8 @@
+# technische test
+
 Ik heb zowel tijdens het bouwen van de site als voorafgaand de sprint review gecontroleerd of alles werkt zoals het zou moeten.
+
+# toegankelijkheidstest
 
 Ook heb ik het nogmaals een Lighthouse test gerund op de nieuwe versie. Hieruit kwam een score van 100. 
 
