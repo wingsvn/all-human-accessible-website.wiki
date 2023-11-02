@@ -1,1 +1,11 @@
-ufieghwiufre
+Ik heb met de opdrachtgever van OBA, Mark Vos, en andere studenten een sprint review gedaan via Teams. Ik heb mijn website gepresenteerd aan Mark en verteld dat ik me heb bezig. gehouden met dezelfde userstory, maar dat ik feedback uit de vorige sprint en toegankelijkheid erin heb verwerkt. 
+
+Na het presenteren van mijn website heb ik feedback ontvangen, namelijk het volgende:
+* Een button toevoegen i.p.v. de scroll-bar.
+* Specifieke afbeeldingen voor de DVD's en CD's toevoegen, zoals ik dat voor de boeken heb gedaan.
+* Het zwarte font oogt hard, geef het een zachtere uitstraling, zodat het één geheel lijkt.
+* De rode buttons een andere kleur geven? rode kleur geeft het gevoel gevaar af
+* Misschien DD.MM.JJJJ weglaten wanneer er nog maar 4 dagen over zijn?
+* Verder goed consistent en duidelijk.
+
+Dit neem ik mee naar de volgende sprint door er issues van aan te maken.
