@@ -1,4 +1,6 @@
-Ik heb met de opdrachtgever van OBA, Mark Vos, en andere studenten een sprint review gedaan via Teams. Ik heb mijn website gepresenteerd aan Mark en verteld dat ik me heb bezig. gehouden met dezelfde userstory, maar dat ik feedback uit de vorige sprint en toegankelijkheid erin heb verwerkt. 
+Ik heb met de opdrachtgever van OBA, Mark Vos, en andere studenten een sprint review gedaan via Teams. Ik heb mijn website gepresenteerd aan Mark en verteld dat ik me heb bezig gehouden met dezelfde userstory, maar dat ik feedback uit de vorige sprint en toegankelijkheid erin heb verwerkt.
+<img width="800" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/2f3c7edc-63a2-4ff2-9788-c6c698ac60a4">
+ 
 
 <img width="800" alt="image" src="https://github.com/wingsvn/all-human-accessible-website/assets/144009709/e4e99c90-07ae-4437-8b29-2a6eb1193506">
 
